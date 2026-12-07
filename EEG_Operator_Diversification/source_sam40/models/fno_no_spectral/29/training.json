@@ -1,0 +1,123 @@
+{
+  "method": "fno_no_spectral",
+  "seed": 29,
+  "best_step": 800,
+  "best_validation_nmse": 0.16032324731349945,
+  "parameter_count_real": 1368,
+  "training_seconds": 6.744926929473877,
+  "history": [
+    {
+      "step": 0,
+      "validation_nmse": 0.33416876196861267,
+      "training_loss": null
+    },
+    {
+      "step": 50,
+      "validation_nmse": 0.3090571165084839,
+      "training_loss": 0.2996002733707428
+    },
+    {
+      "step": 100,
+      "validation_nmse": 0.2650022506713867,
+      "training_loss": 0.17696091532707214
+    },
+    {
+      "step": 150,
+      "validation_nmse": 0.21665583550930023,
+      "training_loss": 0.21358340978622437
+    },
+    {
+      "step": 200,
+      "validation_nmse": 0.18638896942138672,
+      "training_loss": 0.1777414083480835
+    },
+    {
+      "step": 250,
+      "validation_nmse": 0.17793691158294678,
+      "training_loss": 0.15239474177360535
+    },
+    {
+      "step": 300,
+      "validation_nmse": 0.17265814542770386,
+      "training_loss": 0.16885122656822205
+    },
+    {
+      "step": 350,
+      "validation_nmse": 0.17000535130500793,
+      "training_loss": 0.1452016681432724
+    },
+    {
+      "step": 400,
+      "validation_nmse": 0.1684136837720871,
+      "training_loss": 0.14356008172035217
+    },
+    {
+      "step": 450,
+      "validation_nmse": 0.16756421327590942,
+      "training_loss": 0.1481340080499649
+    },
+    {
+      "step": 500,
+      "validation_nmse": 0.1659400761127472,
+      "training_loss": 0.14795337617397308
+    },
+    {
+      "step": 550,
+      "validation_nmse": 0.16479891538619995,
+      "training_loss": 0.14554107189178467
+    },
+    {
+      "step": 600,
+      "validation_nmse": 0.1634063571691513,
+      "training_loss": 0.14748336374759674
+    },
+    {
+      "step": 650,
+      "validation_nmse": 0.1623816192150116,
+      "training_loss": 0.14785613119602203
+    },
+    {
+      "step": 700,
+      "validation_nmse": 0.16120027005672455,
+      "training_loss": 0.12599264085292816
+    },
+    {
+      "step": 750,
+      "validation_nmse": 0.160604327917099,
+      "training_loss": 0.12937554717063904
+    },
+    {
+      "step": 800,
+      "validation_nmse": 0.16032324731349945,
+      "training_loss": 0.1346411406993866
+    }
+  ],
+  "config": {
+    "name": "sam40_added_corruption_preliminary_v1",
+    "subset_participants": 24,
+    "unique_windows_per_participant": 36,
+    "split_seed": 1729,
+    "seeds": [
+      11,
+      29,
+      47
+    ],
+    "steps": 800,
+    "batch_size": 48,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "width": 16,
+    "modes": 64,
+    "layers": 3,
+    "spectral_loss_weight": 0.1,
+    "validation_every": 50,
+    "evaluation_seed": 20261130,
+    "bootstrap": 10000,
+    "primary_metric": "participant_mean_nmse",
+    "checkpoint_selection": "lowest fixed validation-grid participant-mean NMSE; includes step 0",
+    "test_use": "evaluate after fitting all models; no test-based checkpoint or protocol selection",
+    "clinical_claim": null,
+    "privacy_claim": null
+  },
+  "device": "cuda"
+}

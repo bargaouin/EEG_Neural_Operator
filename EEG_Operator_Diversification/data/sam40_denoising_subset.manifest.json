@@ -1,0 +1,91 @@
+{
+  "origin": "real",
+  "dataset": "sam40",
+  "task": "added-corruption removal",
+  "sampling_hz": 128,
+  "channels": [
+    "F3",
+    "F4",
+    "F7",
+    "F8",
+    "P3",
+    "P4",
+    "P7",
+    "P8"
+  ],
+  "units": "baseline-relative amplitude",
+  "reference_is_artifact_free": false,
+  "source_sha256": "32e845b9b969cfc8c614bc812c7528b652f2028ef65548f7bff2be8a2da056b8",
+  "source": "https://api.figshare.com/v2/articles/14562090/versions/1",
+  "source_metadata": {
+    "origin": "real",
+    "dataset": "sam40",
+    "channels": [
+      "F3",
+      "F4",
+      "F7",
+      "F8",
+      "P3",
+      "P4",
+      "P7",
+      "P8"
+    ],
+    "sampling_hz": 128,
+    "units": "baseline-relative amplitude",
+    "phases": [
+      "relax",
+      "task"
+    ],
+    "source": "https://api.figshare.com/v2/articles/14562090/versions/1",
+    "reference_is_artifact_free": false,
+    "clinical_claim": null
+  },
+  "participants": 24,
+  "unique_windows_per_participant": 36,
+  "subset_seed": 1729,
+  "splits": {
+    "test": [
+      "sam40:01",
+      "sam40:03",
+      "sam40:08",
+      "sam40:13",
+      "sam40:14",
+      "sam40:16",
+      "sam40:17",
+      "sam40:20"
+    ],
+    "validation": [
+      "sam40:02",
+      "sam40:11",
+      "sam40:18",
+      "sam40:23"
+    ],
+    "train": [
+      "sam40:04",
+      "sam40:05",
+      "sam40:06",
+      "sam40:07",
+      "sam40:09",
+      "sam40:10",
+      "sam40:12",
+      "sam40:15",
+      "sam40:19",
+      "sam40:21",
+      "sam40:22",
+      "sam40:24"
+    ]
+  },
+  "reused_relaxation_windows_deduplicated": true,
+  "clinical_claim": null,
+  "shape": [
+    864,
+    8,
+    256
+  ],
+  "subset_sha256": "0d3f95898e6224fb595c8631e8f7a35776b349ed7792476f2c85f11cd361e1d6",
+  "split_windows": {
+    "test": 288,
+    "validation": 144,
+    "train": 432
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "status": "completed",
+  "development": false,
+  "evaluation_split": "test",
+  "trained_models": 18,
+  "baseline_methods": 6,
+  "participants_evaluated": 8,
+  "evaluation_views": 2592,
+  "elapsed_seconds": 210.78791999816895,
+  "signature": "434832654a843720d51427b0108279bc2461baafa5cccad8e1b9d14f9eb01fc6",
+  "note": "Controlled removal of added corruption; reference EEG may retain native artifacts"
+}

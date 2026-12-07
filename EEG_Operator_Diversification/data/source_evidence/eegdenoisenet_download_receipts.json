@@ -1,0 +1,16 @@
+[
+  {
+    "path": "/workspace/scratch/70df879df337/diversification_work/source_cache/eegdenoisenet/EEG_all_epochs.npy",
+    "url": "https://raw.githubusercontent.com/ncclabsustech/EEGdenoiseNet/master/data/EEG_all_epochs.npy",
+    "bytes": 18489424,
+    "sha256": "89350579007ab18daf918a26c9f730484ba3755e861bbf8a6f68d1657843a748",
+    "git_blob_sha": "9a115bc5731238042e9c8b67a2ba497c22370f10"
+  },
+  {
+    "path": "/workspace/scratch/70df879df337/diversification_work/source_cache/eegdenoisenet/EOG_all_epochs.npy",
+    "url": "https://raw.githubusercontent.com/ncclabsustech/EEGdenoiseNet/master/data/EOG_all_epochs.npy",
+    "bytes": 13926480,
+    "sha256": "fe31f2c22efce5da7488a1047b6f05d678e80f48d22e20a70972aaf13784fa0a",
+    "git_blob_sha": "4b81426cb82692b05a3f14b13587bfd8a16e067f"
+  }
+]

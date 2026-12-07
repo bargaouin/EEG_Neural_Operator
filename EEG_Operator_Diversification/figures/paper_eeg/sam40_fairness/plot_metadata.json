@@ -1,0 +1,45 @@
+{
+  "source": "/lustre/home/bargaouin/eeg-response-bench/EEG_Operator_Diversification/results/diversification_gpu_20261130T201314Z/sam40_fairness/fixed_example.npz",
+  "source_sha256": "3bb251220a39cba0c057586e9eef2777d4b52e77b66ff234a0cd4a66eeb8883b",
+  "dataset": "sam40_fairness",
+  "sampling_hz": 128.0,
+  "seed": 11,
+  "fixed_example_condition": {
+    "kind": "gaussian",
+    "snr_db": 0.0,
+    "reference_index": 0
+  },
+  "channel_index": 0,
+  "channel_name": "F3",
+  "amplitude_units": "Baseline-relative amplitude",
+  "zoom_seconds": [
+    0.5,
+    1.0
+  ],
+  "metrics_scope": "One saved example and selected channel; not test-set averages",
+  "example_nmse": {
+    "noisy": 0.8091980600750379,
+    "fno": 0.25200614091214996,
+    "cnn": 0.15809895026690612,
+    "cnn_fair": 0.1364081444690635,
+    "hampel_wiener": 0.351828080932455
+  },
+  "caption": "Fixed test example from SAM40, channel F3, gaussian, 0 dB. Reference recordings, corrupted inputs, and reconstructions use the stored amplitude scale. The displayed model outputs come from the saved fixed example for seed 11. Report aggregate results separately from this illustration.",
+  "figure_files": [
+    "/lustre/home/bargaouin/eeg-response-bench/EEG_Operator_Diversification/figures/paper_eeg/sam40_fairness/waveforms.pdf",
+    "/lustre/home/bargaouin/eeg-response-bench/EEG_Operator_Diversification/figures/paper_eeg/sam40_fairness/waveforms.svg",
+    "/lustre/home/bargaouin/eeg-response-bench/EEG_Operator_Diversification/figures/paper_eeg/sam40_fairness/waveforms.png",
+    "/lustre/home/bargaouin/eeg-response-bench/EEG_Operator_Diversification/figures/paper_eeg/sam40_fairness/waveforms_zoom.pdf",
+    "/lustre/home/bargaouin/eeg-response-bench/EEG_Operator_Diversification/figures/paper_eeg/sam40_fairness/waveforms_zoom.svg",
+    "/lustre/home/bargaouin/eeg-response-bench/EEG_Operator_Diversification/figures/paper_eeg/sam40_fairness/waveforms_zoom.png",
+    "/lustre/home/bargaouin/eeg-response-bench/EEG_Operator_Diversification/figures/paper_eeg/sam40_fairness/errors.pdf",
+    "/lustre/home/bargaouin/eeg-response-bench/EEG_Operator_Diversification/figures/paper_eeg/sam40_fairness/errors.svg",
+    "/lustre/home/bargaouin/eeg-response-bench/EEG_Operator_Diversification/figures/paper_eeg/sam40_fairness/errors.png",
+    "/lustre/home/bargaouin/eeg-response-bench/EEG_Operator_Diversification/figures/paper_eeg/sam40_fairness/spectrum.pdf",
+    "/lustre/home/bargaouin/eeg-response-bench/EEG_Operator_Diversification/figures/paper_eeg/sam40_fairness/spectrum.svg",
+    "/lustre/home/bargaouin/eeg-response-bench/EEG_Operator_Diversification/figures/paper_eeg/sam40_fairness/spectrum.png",
+    "/lustre/home/bargaouin/eeg-response-bench/EEG_Operator_Diversification/figures/paper_eeg/sam40_fairness/all_channels.pdf",
+    "/lustre/home/bargaouin/eeg-response-bench/EEG_Operator_Diversification/figures/paper_eeg/sam40_fairness/all_channels.svg",
+    "/lustre/home/bargaouin/eeg-response-bench/EEG_Operator_Diversification/figures/paper_eeg/sam40_fairness/all_channels.png"
+  ]
+}

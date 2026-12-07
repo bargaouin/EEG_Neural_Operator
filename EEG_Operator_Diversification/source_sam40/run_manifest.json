@@ -1,0 +1,140 @@
+{
+  "config": {
+    "name": "sam40_added_corruption_preliminary_v1",
+    "subset_participants": 24,
+    "unique_windows_per_participant": 36,
+    "split_seed": 1729,
+    "seeds": [
+      11,
+      29,
+      47
+    ],
+    "steps": 800,
+    "batch_size": 48,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "width": 16,
+    "modes": 64,
+    "layers": 3,
+    "spectral_loss_weight": 0.1,
+    "validation_every": 50,
+    "evaluation_seed": 20261130,
+    "bootstrap": 10000,
+    "primary_metric": "participant_mean_nmse",
+    "checkpoint_selection": "lowest fixed validation-grid participant-mean NMSE; includes step 0",
+    "test_use": "evaluate after fitting all models; no test-based checkpoint or protocol selection",
+    "clinical_claim": null,
+    "privacy_claim": null
+  },
+  "data_sha256": "0d3f95898e6224fb595c8631e8f7a35776b349ed7792476f2c85f11cd361e1d6",
+  "metadata": {
+    "origin": "real",
+    "dataset": "sam40",
+    "task": "added-corruption removal",
+    "sampling_hz": 128,
+    "channels": [
+      "F3",
+      "F4",
+      "F7",
+      "F8",
+      "P3",
+      "P4",
+      "P7",
+      "P8"
+    ],
+    "units": "baseline-relative amplitude",
+    "reference_is_artifact_free": false,
+    "source_sha256": "32e845b9b969cfc8c614bc812c7528b652f2028ef65548f7bff2be8a2da056b8",
+    "source": "https://api.figshare.com/v2/articles/14562090/versions/1",
+    "source_metadata": {
+      "origin": "real",
+      "dataset": "sam40",
+      "channels": [
+        "F3",
+        "F4",
+        "F7",
+        "F8",
+        "P3",
+        "P4",
+        "P7",
+        "P8"
+      ],
+      "sampling_hz": 128,
+      "units": "baseline-relative amplitude",
+      "phases": [
+        "relax",
+        "task"
+      ],
+      "source": "https://api.figshare.com/v2/articles/14562090/versions/1",
+      "reference_is_artifact_free": false,
+      "clinical_claim": null
+    },
+    "participants": 24,
+    "unique_windows_per_participant": 36,
+    "subset_seed": 1729,
+    "splits": {
+      "test": [
+        "sam40:01",
+        "sam40:03",
+        "sam40:08",
+        "sam40:13",
+        "sam40:14",
+        "sam40:16",
+        "sam40:17",
+        "sam40:20"
+      ],
+      "validation": [
+        "sam40:02",
+        "sam40:11",
+        "sam40:18",
+        "sam40:23"
+      ],
+      "train": [
+        "sam40:04",
+        "sam40:05",
+        "sam40:06",
+        "sam40:07",
+        "sam40:09",
+        "sam40:10",
+        "sam40:12",
+        "sam40:15",
+        "sam40:19",
+        "sam40:21",
+        "sam40:22",
+        "sam40:24"
+      ]
+    },
+    "reused_relaxation_windows_deduplicated": true,
+    "clinical_claim": null
+  },
+  "environment": {
+    "python": "3.11.6",
+    "platform": "Linux-5.14.0-427.33.1.el9_4.x86_64-x86_64-with-glibc2.34",
+    "numpy": "2.4.6",
+    "torch": "2.6.0+cu126",
+    "device": "cuda",
+    "slurm_job_id": "3593887",
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "source_hashes": {
+      "data.py": "8724a58cdd2429ee7b58a85d4960b4d740211ccb6d648118c07f534206044a1c",
+      "corruption.py": "5aca67ce75ad7fe15475af53c75eaed1d6c78f222735017da73a303252a6232f",
+      "models.py": "5114a96026a84b22b8ab87d8b045b7dd66ee6d78627127f14e2c0c490c699e06",
+      "baselines.py": "4bb093cc2a21a55332d7ba6db8cbf0a81ffc1c0deaaeb648c84b4bb466f3727d",
+      "metrics.py": "64beb08aaafba5c630dd1a2cb9b5ee14409cfd21705f17a846d4aa1307e843a9",
+      "run.py": "9cdb5f099cc677820354e068356bc34920cf88bc3442ad3e24445f0f160b8b2c"
+    }
+  },
+  "evaluation_split": "test",
+  "development": false,
+  "methods": [
+    "fno",
+    "fno_no_spectral",
+    "fno_no_robust",
+    "fno_no_residual",
+    "fno_no_spectral_loss",
+    "cnn"
+  ],
+  "inference_batch": 128,
+  "normalization": "per-channel RMS fitted on training references only",
+  "signature": "434832654a843720d51427b0108279bc2461baafa5cccad8e1b9d14f9eb01fc6"
+}

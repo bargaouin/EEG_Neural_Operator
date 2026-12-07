@@ -1,0 +1,66 @@
+{
+  "status": "prepared_and_validation_checked",
+  "generated_utc": "2026-11-30T19:56:05.420970+00:00",
+  "full_new_test_evaluation_completed": false,
+  "contract_checks_passed": 4,
+  "frozen_model_loading_fixture_checks": 18,
+  "new_data": {
+    "physionet_mmi": {
+      "participants": 24,
+      "reference_windows": 864,
+      "shape": [
+        864,
+        8,
+        256
+      ],
+      "role": "external frozen-model test cohort"
+    },
+    "eegdenoisenet_eog": {
+      "reference_epochs": 640,
+      "split": [
+        384,
+        128,
+        128
+      ],
+      "shape": [
+        640,
+        1,
+        256
+      ],
+      "role": "fresh single-channel EEG/EOG epoch-disjoint denoising",
+      "donor_ids_available": false
+    }
+  },
+  "fair_cnn_parameters": {
+    "eight_channel": 98808,
+    "one_channel": 100213
+  },
+  "fno_parameters": {
+    "eight_channel": 99672,
+    "one_channel": 99441
+  },
+  "full_protocol": {
+    "steps": 800,
+    "seeds": [
+      11,
+      29,
+      47
+    ],
+    "new_neural_fits": 24,
+    "reused_frozen_models": 18
+  },
+  "validation_only_smoke": {
+    "steps": 40,
+    "seeds": [
+      11
+    ],
+    "seconds": 10.391476154327393,
+    "test_sets_evaluated": false
+  },
+  "data_sha256": {
+    "eegdenoisenet_eog_subset.npz": "ce40a2fae98fe80fd503d8768b86583f535c1f1e08a148b4d810c563d0dd7728",
+    "physionet_mmi_external.npz": "ecbfefb0b5356deeded09ad530ec8f7881a7c95fc6387fa4a5b70d0bd8ee5f31",
+    "sam40_denoising_subset.npz": "0d3f95898e6224fb595c8631e8f7a35776b349ed7792476f2c85f11cd361e1d6",
+    "eegdenoisenet_eog_artifacts.npz": "32239d8523c90fc3dafdb2329065e611d380bcd9320025b442e43544a90fa631"
+  }
+}

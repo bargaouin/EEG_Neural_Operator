@@ -1,0 +1,45 @@
+{
+  "source": "/lustre/home/bargaouin/eeg-response-bench/EEG_Operator_Diversification/results/diversification_gpu_20261130T201314Z/physionet_transfer/fixed_example.npz",
+  "source_sha256": "805220f2f622eaccf63f69c985ea66dce89b4b9ca9d0d0e00992315706ca2d42",
+  "dataset": "physionet_transfer",
+  "sampling_hz": 128.0,
+  "seed": 11,
+  "fixed_example_condition": {
+    "kind": "gaussian",
+    "snr_db": 0.0,
+    "reference_index": 0
+  },
+  "channel_index": 0,
+  "channel_name": "F3",
+  "amplitude_units": "Baseline-relative amplitude",
+  "zoom_seconds": [
+    0.5,
+    1.0
+  ],
+  "metrics_scope": "One saved example and selected channel; not test-set averages",
+  "example_nmse": {
+    "noisy": 0.7494072865081678,
+    "fno": 0.21133003183791424,
+    "cnn": 0.15526664531708068,
+    "cnn_fair": 0.13915241644756463,
+    "hampel_wiener": 0.2798664660121361
+  },
+  "caption": "Fixed test example from PhysioNet transfer, channel F3, gaussian, 0 dB. Reference recordings, corrupted inputs, and reconstructions use the stored amplitude scale. The displayed model outputs come from the saved fixed example for seed 11. Report aggregate results separately from this illustration.",
+  "figure_files": [
+    "/lustre/home/bargaouin/eeg-response-bench/EEG_Operator_Diversification/figures/paper_eeg/physionet_transfer/waveforms.pdf",
+    "/lustre/home/bargaouin/eeg-response-bench/EEG_Operator_Diversification/figures/paper_eeg/physionet_transfer/waveforms.svg",
+    "/lustre/home/bargaouin/eeg-response-bench/EEG_Operator_Diversification/figures/paper_eeg/physionet_transfer/waveforms.png",
+    "/lustre/home/bargaouin/eeg-response-bench/EEG_Operator_Diversification/figures/paper_eeg/physionet_transfer/waveforms_zoom.pdf",
+    "/lustre/home/bargaouin/eeg-response-bench/EEG_Operator_Diversification/figures/paper_eeg/physionet_transfer/waveforms_zoom.svg",
+    "/lustre/home/bargaouin/eeg-response-bench/EEG_Operator_Diversification/figures/paper_eeg/physionet_transfer/waveforms_zoom.png",
+    "/lustre/home/bargaouin/eeg-response-bench/EEG_Operator_Diversification/figures/paper_eeg/physionet_transfer/errors.pdf",
+    "/lustre/home/bargaouin/eeg-response-bench/EEG_Operator_Diversification/figures/paper_eeg/physionet_transfer/errors.svg",
+    "/lustre/home/bargaouin/eeg-response-bench/EEG_Operator_Diversification/figures/paper_eeg/physionet_transfer/errors.png",
+    "/lustre/home/bargaouin/eeg-response-bench/EEG_Operator_Diversification/figures/paper_eeg/physionet_transfer/spectrum.pdf",
+    "/lustre/home/bargaouin/eeg-response-bench/EEG_Operator_Diversification/figures/paper_eeg/physionet_transfer/spectrum.svg",
+    "/lustre/home/bargaouin/eeg-response-bench/EEG_Operator_Diversification/figures/paper_eeg/physionet_transfer/spectrum.png",
+    "/lustre/home/bargaouin/eeg-response-bench/EEG_Operator_Diversification/figures/paper_eeg/physionet_transfer/all_channels.pdf",
+    "/lustre/home/bargaouin/eeg-response-bench/EEG_Operator_Diversification/figures/paper_eeg/physionet_transfer/all_channels.svg",
+    "/lustre/home/bargaouin/eeg-response-bench/EEG_Operator_Diversification/figures/paper_eeg/physionet_transfer/all_channels.png"
+  ]
+}

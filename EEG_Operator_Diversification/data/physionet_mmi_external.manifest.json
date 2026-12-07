@@ -1,0 +1,182 @@
+{
+  "origin": "real",
+  "dataset": "physionet_mmi",
+  "sampling_hz": 128,
+  "channels": [
+    "F3",
+    "F4",
+    "F7",
+    "F8",
+    "P3",
+    "P4",
+    "P7",
+    "P8"
+  ],
+  "units": "participant-baseline-relative amplitude",
+  "source": "https://physionet.org/files/eegmmidb/1.0.0/",
+  "native_sampling_hz": 160,
+  "evaluation": "external source-trained transfer; observed R01 RMS calibration; no target fitting",
+  "phases": [
+    "eyes_open",
+    "eyes_closed"
+  ],
+  "clinical_claim": null,
+  "reference_is_artifact_free": false,
+  "splits": {
+    "test": [
+      "physionet:S001",
+      "physionet:S002",
+      "physionet:S003",
+      "physionet:S004",
+      "physionet:S005",
+      "physionet:S006",
+      "physionet:S007",
+      "physionet:S008",
+      "physionet:S009",
+      "physionet:S010",
+      "physionet:S011",
+      "physionet:S012",
+      "physionet:S013",
+      "physionet:S014",
+      "physionet:S015",
+      "physionet:S016",
+      "physionet:S017",
+      "physionet:S018",
+      "physionet:S019",
+      "physionet:S020",
+      "physionet:S021",
+      "physionet:S022",
+      "physionet:S023",
+      "physionet:S024"
+    ]
+  },
+  "audit": [
+    {
+      "subject": 1,
+      "status": "admitted",
+      "windows": 36
+    },
+    {
+      "subject": 2,
+      "status": "admitted",
+      "windows": 36
+    },
+    {
+      "subject": 3,
+      "status": "admitted",
+      "windows": 36
+    },
+    {
+      "subject": 4,
+      "status": "admitted",
+      "windows": 36
+    },
+    {
+      "subject": 5,
+      "status": "admitted",
+      "windows": 36
+    },
+    {
+      "subject": 6,
+      "status": "admitted",
+      "windows": 36
+    },
+    {
+      "subject": 7,
+      "status": "admitted",
+      "windows": 36
+    },
+    {
+      "subject": 8,
+      "status": "admitted",
+      "windows": 36
+    },
+    {
+      "subject": 9,
+      "status": "admitted",
+      "windows": 36
+    },
+    {
+      "subject": 10,
+      "status": "admitted",
+      "windows": 36
+    },
+    {
+      "subject": 11,
+      "status": "admitted",
+      "windows": 36
+    },
+    {
+      "subject": 12,
+      "status": "admitted",
+      "windows": 36
+    },
+    {
+      "subject": 13,
+      "status": "admitted",
+      "windows": 36
+    },
+    {
+      "subject": 14,
+      "status": "admitted",
+      "windows": 36
+    },
+    {
+      "subject": 15,
+      "status": "admitted",
+      "windows": 36
+    },
+    {
+      "subject": 16,
+      "status": "admitted",
+      "windows": 36
+    },
+    {
+      "subject": 17,
+      "status": "admitted",
+      "windows": 36
+    },
+    {
+      "subject": 18,
+      "status": "admitted",
+      "windows": 36
+    },
+    {
+      "subject": 19,
+      "status": "admitted",
+      "windows": 36
+    },
+    {
+      "subject": 20,
+      "status": "admitted",
+      "windows": 36
+    },
+    {
+      "subject": 21,
+      "status": "admitted",
+      "windows": 36
+    },
+    {
+      "subject": 22,
+      "status": "admitted",
+      "windows": 36
+    },
+    {
+      "subject": 23,
+      "status": "admitted",
+      "windows": 36
+    },
+    {
+      "subject": 24,
+      "status": "admitted",
+      "windows": 36
+    }
+  ],
+  "independent_unit": "participant",
+  "shape": [
+    864,
+    8,
+    256
+  ],
+  "sha256": "ecbfefb0b5356deeded09ad530ec8f7881a7c95fc6387fa4a5b70d0bd8ee5f31"
+}
