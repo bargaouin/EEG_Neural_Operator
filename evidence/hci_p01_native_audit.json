@@ -1,0 +1,48 @@
+[
+  {
+    "participant": "hci:p01",
+    "cycle": 1,
+    "status": "admitted",
+    "marker_rule": "unique_360_second_marker_chain",
+    "original_file_sha256": "05f433d38893a6051310e4ac71c4430c0d8872117b7b88b4c7b5470fbff4f800",
+    "phase_starts_resampled": [
+      26034,
+      71993,
+      117825,
+      163853,
+      209929
+    ],
+    "accepted_trajectories": 3,
+    "rejected_windows": [
+      {
+        "window": 19,
+        "reason": "extreme_baseline_relative_amplitude"
+      }
+    ]
+  },
+  {
+    "participant": "hci:p01",
+    "cycle": 2,
+    "status": "admitted",
+    "marker_rule": "unique_360_second_marker_chain",
+    "original_file_sha256": "05f433d38893a6051310e4ac71c4430c0d8872117b7b88b4c7b5470fbff4f800",
+    "phase_starts_resampled": [
+      26034,
+      71993,
+      117825,
+      163853,
+      209929
+    ],
+    "accepted_trajectories": 2,
+    "rejected_windows": [
+      {
+        "window": 0,
+        "reason": "extreme_baseline_relative_amplitude"
+      },
+      {
+        "window": 9,
+        "reason": "extreme_baseline_relative_amplitude"
+      }
+    ]
+  }
+]

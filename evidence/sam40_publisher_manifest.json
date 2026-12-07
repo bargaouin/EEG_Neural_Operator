@@ -1,0 +1,20 @@
+{
+  "dataset": "sam40",
+  "version": 1,
+  "license": {
+    "value": 1,
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "source": "https://api.figshare.com/v2/articles/14562090/versions/1",
+  "role": "acute task/relaxation",
+  "files": [
+    {
+      "name": "Data.rar",
+      "url": "https://ndownloader.figshare.com/files/27956376",
+      "size": 760373159,
+      "checksum": "318b8b0c4e5a22c6e903534a842ce683",
+      "algorithm": "md5"
+    }
+  ]
+}

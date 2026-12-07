@@ -1,0 +1,2 @@
+[console_scripts]
+eeg-response = eeg_response.cli:main

@@ -1,0 +1,171 @@
+[
+  {
+    "dataset": "sam40",
+    "method": "independent_ddpm",
+    "configured_epsilon": null,
+    "evidence_level": "infrastructure_pilot",
+    "participants": 8,
+    "augmentation_minus_real_only_ba": -0.05787037037037035,
+    "paired_participant_95ci": [
+      -0.11226851851851846,
+      -0.0034722222222222238
+    ],
+    "interpretation": "Conditional on fitted models and fixed test predictions; repeated folds/seeds are not independent participants"
+  },
+  {
+    "dataset": "sam40",
+    "method": "joint_ddpm",
+    "configured_epsilon": null,
+    "evidence_level": "infrastructure_pilot",
+    "participants": 8,
+    "augmentation_minus_real_only_ba": -0.08449074074074073,
+    "paired_participant_95ci": [
+      -0.12271412037037036,
+      -0.043981481481481434
+    ],
+    "interpretation": "Conditional on fitted models and fixed test predictions; repeated folds/seeds are not independent participants"
+  },
+  {
+    "dataset": "sam40",
+    "method": "joint_psd_ddpm",
+    "configured_epsilon": 8.0,
+    "evidence_level": "infrastructure_pilot",
+    "participants": 8,
+    "augmentation_minus_real_only_ba": -0.08217592592592592,
+    "paired_participant_95ci": [
+      -0.14467592592592593,
+      -0.01733217592592607
+    ],
+    "interpretation": "Conditional on fitted models and fixed test predictions; repeated folds/seeds are not independent participants"
+  },
+  {
+    "dataset": "sam40",
+    "method": "joint_psd_ddpm",
+    "configured_epsilon": null,
+    "evidence_level": "infrastructure_pilot",
+    "participants": 8,
+    "augmentation_minus_real_only_ba": -0.08680555555555554,
+    "paired_participant_95ci": [
+      -0.12499999999999999,
+      -0.04745370370370368
+    ],
+    "interpretation": "Conditional on fitted models and fixed test predictions; repeated folds/seeds are not independent participants"
+  },
+  {
+    "dataset": "sam40",
+    "method": "response_ddpm",
+    "configured_epsilon": 8.0,
+    "evidence_level": "infrastructure_pilot",
+    "participants": 8,
+    "augmentation_minus_real_only_ba": -0.09027777777777776,
+    "paired_participant_95ci": [
+      -0.14814814814814808,
+      -0.025434027777777944
+    ],
+    "interpretation": "Conditional on fitted models and fixed test predictions; repeated folds/seeds are not independent participants"
+  },
+  {
+    "dataset": "sam40",
+    "method": "response_ddpm",
+    "configured_epsilon": null,
+    "evidence_level": "infrastructure_pilot",
+    "participants": 8,
+    "augmentation_minus_real_only_ba": -0.07638888888888885,
+    "paired_participant_95ci": [
+      -0.11574074074074069,
+      -0.03929398148148172
+    ],
+    "interpretation": "Conditional on fitted models and fixed test predictions; repeated folds/seeds are not independent participants"
+  },
+  {
+    "dataset": "sam40",
+    "method": "response_independent",
+    "configured_epsilon": null,
+    "evidence_level": "infrastructure_pilot",
+    "participants": 8,
+    "augmentation_minus_real_only_ba": -0.04398148148148147,
+    "paired_participant_95ci": [
+      -0.09722222222222221,
+      0.012731481481481469
+    ],
+    "interpretation": "Conditional on fitted models and fixed test predictions; repeated folds/seeds are not independent participants"
+  },
+  {
+    "dataset": "sam40",
+    "method": "response_no_psd",
+    "configured_epsilon": null,
+    "evidence_level": "infrastructure_pilot",
+    "participants": 8,
+    "augmentation_minus_real_only_ba": -0.07986111111111108,
+    "paired_participant_95ci": [
+      -0.11921296296296295,
+      -0.04166666666666663
+    ],
+    "interpretation": "Conditional on fitted models and fixed test predictions; repeated folds/seeds are not independent participants"
+  },
+  {
+    "dataset": "sam40",
+    "method": "response_unpaired",
+    "configured_epsilon": null,
+    "evidence_level": "infrastructure_pilot",
+    "participants": 8,
+    "augmentation_minus_real_only_ba": -0.0844907407407407,
+    "paired_participant_95ci": [
+      -0.12499999999999996,
+      -0.045138888888888846
+    ],
+    "interpretation": "Conditional on fitted models and fixed test predictions; repeated folds/seeds are not independent participants"
+  },
+  {
+    "dataset": "sam40",
+    "method": "spectral_gaussian",
+    "configured_epsilon": 8.0,
+    "evidence_level": "infrastructure_pilot",
+    "participants": 8,
+    "augmentation_minus_real_only_ba": -0.04282407407407407,
+    "paired_participant_95ci": [
+      -0.10532407407407406,
+      0.019675925925925902
+    ],
+    "interpretation": "Conditional on fitted models and fixed test predictions; repeated folds/seeds are not independent participants"
+  },
+  {
+    "dataset": "sam40",
+    "method": "spectral_gaussian",
+    "configured_epsilon": null,
+    "evidence_level": "infrastructure_pilot",
+    "participants": 8,
+    "augmentation_minus_real_only_ba": -0.0023148148148147835,
+    "paired_participant_95ci": [
+      -0.03127893518518515,
+      0.024305555555555525
+    ],
+    "interpretation": "Conditional on fitted models and fixed test predictions; repeated folds/seeds are not independent participants"
+  },
+  {
+    "dataset": "sam40",
+    "method": "vae",
+    "configured_epsilon": 8.0,
+    "evidence_level": "infrastructure_pilot",
+    "participants": 8,
+    "augmentation_minus_real_only_ba": -0.05787037037037034,
+    "paired_participant_95ci": [
+      -0.10300925925925922,
+      -0.010416666666666671
+    ],
+    "interpretation": "Conditional on fitted models and fixed test predictions; repeated folds/seeds are not independent participants"
+  },
+  {
+    "dataset": "sam40",
+    "method": "vae",
+    "configured_epsilon": null,
+    "evidence_level": "infrastructure_pilot",
+    "participants": 8,
+    "augmentation_minus_real_only_ba": -0.05092592592592589,
+    "paired_participant_95ci": [
+      -0.10763888888888884,
+      0.0011574074074074264
+    ],
+    "interpretation": "Conditional on fitted models and fixed test predictions; repeated folds/seeds are not independent participants"
+  }
+]

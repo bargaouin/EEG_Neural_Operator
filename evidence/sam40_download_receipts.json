@@ -1,0 +1,11 @@
+[
+  {
+    "path": "data/sam40/raw/Data.rar",
+    "url": "https://ndownloader.figshare.com/files/27956376",
+    "bytes": 760373159,
+    "sha256": "5286eafc236bbff344bdaa34f9205ad350cf2e233ebc97898a141d689c40a6a1",
+    "publisher_checksum": "318b8b0c4e5a22c6e903534a842ce683",
+    "checksum_algorithm": "md5",
+    "extracted_files": 965
+  }
+]

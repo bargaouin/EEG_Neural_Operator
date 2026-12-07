@@ -1,0 +1,20 @@
+{
+  "dataset": "stroop",
+  "version": 1,
+  "license": {
+    "value": 2,
+    "name": "CC0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source": "https://api.figshare.com/v2/articles/24032265/versions/1",
+  "role": "cognitive conflict; auxiliary only",
+  "files": [
+    {
+      "name": "fNIRS-EEG_Stroop.zip",
+      "url": "https://ndownloader.figshare.com/files/42141585",
+      "size": 2046755200,
+      "checksum": "21b529a583dda4b1effc3db2c7558b1e",
+      "algorithm": "md5"
+    }
+  ]
+}

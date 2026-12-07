@@ -1,0 +1,245 @@
+{
+  "status": "completed",
+  "evidence_level": "infrastructure_pilot",
+  "origin": "real",
+  "dataset": "sam40",
+  "data_sha256": "8ec1852408c1c4ed837b66c7d8691f48d59b139b3ea318d22b1fad5502ff7ce4",
+  "config": {
+    "method": "joint_psd_ddpm",
+    "epsilon": 8.0,
+    "seed": 11,
+    "fold": 0,
+    "folds": 5,
+    "steps": 50,
+    "width": 16,
+    "diffusion_steps": 50,
+    "sample_steps": 20,
+    "participants_per_step": 4,
+    "windows_per_participant_step": 3,
+    "learning_rate": 0.0005,
+    "clip": 1.0,
+    "synthetic_trajectories": 64,
+    "classifier_steps": 15,
+    "bootstrap": 30,
+    "delta": 1e-05
+  },
+  "environment": {
+    "python": "3.12.14",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "packages": {
+      "torch": "2.6.0+cpu",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.8.0",
+      "opacus": "1.5.4",
+      "mne": "1.9.0"
+    },
+    "git_commit": null,
+    "slurm_job_id": null
+  },
+  "device": "cpu",
+  "elapsed_seconds": 15.52288269996643,
+  "participants": {
+    "train": 26,
+    "validation": 6,
+    "test": 8
+  },
+  "fidelity": {
+    "alpha_response_w1": 0.30216229486568247,
+    "alpha_response_w1_95ci": [
+      0.25358683075871763,
+      0.3758157403104588
+    ],
+    "all_band_response_w1": 0.3245631109672847,
+    "heldout_correlation_mobility_response_w1": 0.09670109179874806,
+    "marginal_log_band_w1": 4.635814104562205,
+    "target": "participant-balanced distribution of local paired-phase responses",
+    "uncertainty": "participant cluster bootstrap, conditional on fitted generator and fixed synthetic draws"
+  },
+  "utility": {
+    "real_only_psd_logreg": {
+      "participant_mean_balanced_accuracy": 0.5949074074074074,
+      "per_participant_balanced_accuracy": {
+        "sam40:09": 0.5740740740740741,
+        "sam40:10": 0.5833333333333333,
+        "sam40:20": 0.7129629629629629,
+        "sam40:21": 0.5925925925925926,
+        "sam40:22": 0.6388888888888888,
+        "sam40:24": 0.5555555555555556,
+        "sam40:32": 0.6574074074074074,
+        "sam40:38": 0.4444444444444444
+      },
+      "balanced_accuracy_95ci": [
+        0.5516493055555556,
+        0.6164930555555554
+      ],
+      "weighted_macro_f1": 0.594853134261174,
+      "nll": 0.674729430511565,
+      "brier": 0.481935817424452,
+      "ece": 0.04026719696000146,
+      "participants": 8,
+      "inferential_unit": "participant"
+    },
+    "real_only_log_euclidean_covariance": {
+      "participant_mean_balanced_accuracy": 0.6377314814814815,
+      "per_participant_balanced_accuracy": {
+        "sam40:09": 0.6388888888888888,
+        "sam40:10": 0.7592592592592593,
+        "sam40:20": 0.7037037037037037,
+        "sam40:21": 0.5925925925925926,
+        "sam40:22": 0.6203703703703703,
+        "sam40:24": 0.6759259259259259,
+        "sam40:32": 0.6944444444444444,
+        "sam40:38": 0.4166666666666667
+      },
+      "balanced_accuracy_95ci": [
+        0.5870659722222222,
+        0.6901620370370369
+      ],
+      "weighted_macro_f1": 0.6372645147444489,
+      "nll": 0.6421527945510787,
+      "brier": 0.450082830864794,
+      "ece": 0.01298061516570389,
+      "participants": 8,
+      "inferential_unit": "participant"
+    },
+    "real_only_eegnet_style": {
+      "participant_mean_balanced_accuracy": 0.49884259259259256,
+      "per_participant_balanced_accuracy": {
+        "sam40:09": 0.5,
+        "sam40:10": 0.5,
+        "sam40:20": 0.5,
+        "sam40:21": 0.5,
+        "sam40:22": 0.49074074074074076,
+        "sam40:24": 0.5,
+        "sam40:32": 0.5,
+        "sam40:38": 0.5
+      },
+      "balanced_accuracy_95ci": [
+        0.4976851851851852,
+        0.5
+      ],
+      "weighted_macro_f1": 0.3328185328185288,
+      "nll": 0.6935221167212282,
+      "brier": 0.5003747099874144,
+      "ece": 0.01075409545942585,
+      "participants": 8,
+      "inferential_unit": "participant"
+    },
+    "synthetic_only_psd_logreg": {
+      "participant_mean_balanced_accuracy": 0.5,
+      "per_participant_balanced_accuracy": {
+        "sam40:09": 0.5,
+        "sam40:10": 0.5,
+        "sam40:20": 0.5,
+        "sam40:21": 0.5,
+        "sam40:22": 0.5,
+        "sam40:24": 0.5,
+        "sam40:32": 0.5,
+        "sam40:38": 0.5
+      },
+      "balanced_accuracy_95ci": [
+        0.5,
+        0.5
+      ],
+      "weighted_macro_f1": 0.33333333333332926,
+      "nll": 9.210340371976182,
+      "brier": 1.0,
+      "ece": 0.5,
+      "participants": 8,
+      "inferential_unit": "participant"
+    },
+    "real_plus_synthetic_psd_logreg": {
+      "participant_mean_balanced_accuracy": 0.5127314814814815,
+      "per_participant_balanced_accuracy": {
+        "sam40:09": 0.6481481481481481,
+        "sam40:10": 0.537037037037037,
+        "sam40:20": 0.5185185185185185,
+        "sam40:21": 0.4537037037037037,
+        "sam40:22": 0.49074074074074076,
+        "sam40:24": 0.5,
+        "sam40:32": 0.4722222222222222,
+        "sam40:38": 0.48148148148148145
+      },
+      "balanced_accuracy_95ci": [
+        0.48810763888888886,
+        0.5446180555555555
+      ],
+      "weighted_macro_f1": 0.5067684017405462,
+      "nll": 0.7728599870217226,
+      "brier": 0.5631773468168139,
+      "ece": 0.15244600446408055,
+      "participants": 8,
+      "inferential_unit": "participant"
+    },
+    "real_plus_ordinary_augmentation": {
+      "participant_mean_balanced_accuracy": 0.5868055555555556,
+      "per_participant_balanced_accuracy": {
+        "sam40:09": 0.5462962962962963,
+        "sam40:10": 0.5833333333333333,
+        "sam40:20": 0.6851851851851851,
+        "sam40:21": 0.5833333333333334,
+        "sam40:22": 0.6388888888888888,
+        "sam40:24": 0.5648148148148149,
+        "sam40:32": 0.6481481481481481,
+        "sam40:38": 0.4444444444444444
+      },
+      "balanced_accuracy_95ci": [
+        0.5459780092592592,
+        0.6036458333333333
+      ],
+      "weighted_macro_f1": 0.5868005738880965,
+      "nll": 0.6729859378031655,
+      "brier": 0.48044073515144664,
+      "ece": 0.043992038103899164,
+      "participants": 8,
+      "inferential_unit": "participant"
+    },
+    "validation_selected_C": 1.0
+  },
+  "membership_attack": {
+    "attack": "white_box_generator_loss_membership",
+    "auc": 0.5528846153846153,
+    "tpr_at_observed_fpr_le_0_1": 0.0,
+    "members": 26,
+    "nonmembers": 8,
+    "minimum_nonzero_fpr": 0.125,
+    "limitation": "Small participant counts cannot resolve security-relevant low-FPR rates; this is one attack, not proof of privacy"
+  },
+  "nearest_neighbor": {
+    "median_synthetic_distance_to_train": 22.411995532282006,
+    "median_synthetic_distance_to_test": 23.355974099773512,
+    "fraction_closer_to_train": 1.0,
+    "distance": "Euclidean fixed log-band features; descriptive only"
+  },
+  "privacy": {
+    "epsilon": 7.991914356732748,
+    "delta": 1e-05,
+    "noise_multiplier": 1.0540771484375,
+    "sampling_rate": 0.15384615384615385,
+    "steps": 50,
+    "clipping_norm": 1.0,
+    "protected_unit": "one participant and all their included windows/sessions",
+    "adjacency": "add/remove-one participant contribution, conditional on fixed public roster and preprocessing specification",
+    "sampler": "independent Bernoulli participant inclusion each step",
+    "accountant": "Opacus RDP",
+    "history": [
+      [
+        1.0540771484375,
+        0.15384615384615385,
+        50
+      ]
+    ],
+    "release_scope": "generator parameters and public-condition postprocessing only; excludes manifests, raw data, training logs, validation and evaluation reports",
+    "randomness": "unpublished entropy-seeded CPU PRNG for private Poisson sampling and Gaussian noise; not cryptographic local DP",
+    "selection": "fixed predeclared steps, no private validation selection of generator checkpoint",
+    "warning": "Budgets are per model. Releasing multiple folds, seeds, or methods requires composition; the source data here are already public."
+  },
+  "clinical_claim": null,
+  "limitations": [
+    "Task-associated EEG responses are not clinical stress/PTSD diagnoses.",
+    "Fixed synthetic draws and fitted models condition the reported bootstrap intervals.",
+    "Native montage replication is separate from cross-hardware transfer.",
+    "No top-tier novelty or benefit is established merely by running this implementation."
+  ]
+}

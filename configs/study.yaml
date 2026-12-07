@@ -1,0 +1,31 @@
+# This file fixes the scientific comparison. Changes require a separate experiment namespace.
+study: paired-response-v1
+datasets: [sam40, hci]
+primary_endpoint: participant_balanced_alpha_response_wasserstein
+secondary_endpoint: heldout_phase_classification_balanced_accuracy
+folds: 5
+seeds: [11, 29, 47]
+methods:
+  - spectral_gaussian
+  - vae
+  - independent_ddpm
+  - joint_ddpm
+  - joint_psd_ddpm
+  - response_ddpm
+  - response_no_psd
+  - response_independent
+  - response_unpaired
+private_methods: [spectral_gaussian, vae, joint_psd_ddpm, response_ddpm]
+privacy_budgets: [3.0, 8.0]
+delta: 0.00001
+steps: 1500
+width: 32
+diffusion_steps: 100
+sample_steps: 30
+participants_per_step: 4
+windows_per_participant_step: 4
+learning_rate: 0.0005
+clip: 1.0
+synthetic_trajectories: 256
+classifier_steps: 200
+bootstrap: 500

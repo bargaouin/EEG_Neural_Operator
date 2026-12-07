@@ -1,0 +1,9 @@
+{
+  "dataset": "rwanda",
+  "source": "https://data.mendeley.com/datasets/gsxphk87mc/1",
+  "metadata_api": "https://data.mendeley.com/public-api/datasets/gsxphk87mc/versions/1/files",
+  "status": "blocked",
+  "observed_error": "HTTP Error 404: Not Found",
+  "training_admitted": false,
+  "reason": "No vetted clinical endpoint or readable native files; no mirrored or invented cohort substituted."
+}

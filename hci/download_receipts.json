@@ -1,0 +1,396 @@
+[
+  {
+    "path": "data/hci/raw/EEG_32_Channel_mapping.xyz",
+    "sha256": "862f234b15bfa49db6fba04fcaf1a62c3e3427cde7c86151804f3faa2df36318",
+    "bytes": 1271,
+    "cached": true
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p1-p5/p01/p01.csv",
+    "sha256": "05f433d38893a6051310e4ac71c4430c0d8872117b7b88b4c7b5470fbff4f800",
+    "bytes": 606286984,
+    "cached": true
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p1-p5/p02/p02.csv",
+    "sha256": "7416ccd164a99ccf004fd88707f347d122b010b1df179855c29f3f6b5f7adfab",
+    "bytes": 600437260,
+    "cached": true
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p1-p5/p03/p03.csv",
+    "sha256": "998b9eea566ffa5b12acb8745f4cee8e79d8e8755d6e8585e29b2b9bd0850ff9",
+    "bytes": 588733766,
+    "cached": true
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p1-p5/p04/p04.csv",
+    "sha256": "3c280e5eb2b6b86475c3c7d75ff79908f991fc30bba42253e78871888d06f9bd",
+    "bytes": 583321075,
+    "cached": true
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p1-p5/p05/p05.csv",
+    "sha256": "a8deee93814a4ad61b36cba1260a5c0d98d258c7120f4d8b95dc8a6eb05b462d",
+    "bytes": 577130685,
+    "cached": true
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p11-p16/p11/p11.csv",
+    "sha256": "151c58c7dcff8b80abac638a8c42fb48468dc4bc208ad41afb8afcf44019377b",
+    "bytes": 624235590,
+    "cached": true
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p11-p16/p12/p12.csv",
+    "sha256": "6e3467e01a09aed04c72498a66b9fa5a0998bdbb009e878d7e504e331f36b017",
+    "bytes": 582379335,
+    "cached": true
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p11-p16/p13/p13.csv",
+    "sha256": "0fe292e8976b29f4bae8340df7807fc2f26c358c9f38b41e52504332d5b7ac2b",
+    "bytes": 567386591,
+    "cached": true
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p11-p16/p15/Notes.txt",
+    "sha256": "3da7baa96cfd9bcf8b4c2f8631e7587101b79065fe2b0a1cf51809d6f9ea3523",
+    "bytes": 201,
+    "cached": true
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p11-p16/p15/p15.csv",
+    "sha256": "02573f5f93c9f698becd60b3bbdb6f09b3131038cd78714fb5d1caf57062f265",
+    "bytes": 589885589,
+    "cached": true
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p11-p16/p16/Notes.txt",
+    "sha256": "fff667e4ef200c3cd89bf4d6c25bb1c9ca840cd9596bbfdc4a9583ed12a0a251",
+    "bytes": 42,
+    "cached": true
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p11-p16/p16/p16.csv",
+    "sha256": "96e059927d1d7739a4212721933eb13f93194d2d921f5268b5994b21db880397",
+    "bytes": 370566655,
+    "cached": true
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p17-p21/p17/p17.csv",
+    "sha256": "aee1e56de4b1e70a9433fa48459dc2e29e6d871a51815bbb269d86241aa22c0e",
+    "bytes": 611289626,
+    "cached": true
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p17-p21/p18/p18.csv",
+    "sha256": "c6c8fe36e008d45b4e5a29ad9db9b3285c821dc10a4210459808a005b7d06eb2",
+    "bytes": 561036072,
+    "cached": true
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p17-p21/p19/p19.csv",
+    "sha256": "e6a90b77e3d3abb3e38224cd68a78cd7b09fd365de89be9aa2ead9b7bc44dbc6",
+    "bytes": 593984137,
+    "cached": true
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p17-p21/p20/p20.csv",
+    "sha256": "a0f979e0008185835365476a911562a35c784c061deace82b5b5873b238316ce",
+    "bytes": 571356080,
+    "cached": true
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p17-p21/p21/p21.csv",
+    "sha256": "879f5a2ec31b4afb40906c25c6f405170b128d259af60a03005a41d1dce16716",
+    "bytes": 607303199,
+    "cached": true
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p22-p27/p22/p22.csv",
+    "sha256": "75d4ab922ff3d1dc698a9f05364a37724db41597ed438e9550cbccb589ec4eba",
+    "bytes": 583380155,
+    "cached": true
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p22-p27/p24/p24.csv",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/EEGfNIRSeye_p22-p27/p24/p24.csv",
+    "bytes": 584985642,
+    "sha256": "88aca36b4a0c8d886ade9e0da706b4b1611873180e06e05f630ca3c101f6f44d",
+    "publisher_checksum": "88aca36b4a0c8d886ade9e0da706b4b1611873180e06e05f630ca3c101f6f44d",
+    "checksum_algorithm": "sha256"
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p22-p27/p25/Note.txt",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/EEGfNIRSeye_p22-p27/p25/Note.txt",
+    "bytes": 68,
+    "sha256": "1115306fc35f7a4015749353137963bb69841be894fa1aaf210e79e1170dc748",
+    "publisher_checksum": "1115306fc35f7a4015749353137963bb69841be894fa1aaf210e79e1170dc748",
+    "checksum_algorithm": "sha256"
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p22-p27/p25/p25.csv",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/EEGfNIRSeye_p22-p27/p25/p25.csv",
+    "bytes": 589972072,
+    "sha256": "8f77606de7b7e46d40ee5758d5521701babeed991cdbaaa34b81138e952394c4",
+    "publisher_checksum": "8f77606de7b7e46d40ee5758d5521701babeed991cdbaaa34b81138e952394c4",
+    "checksum_algorithm": "sha256"
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p22-p27/p26/Note.txt",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/EEGfNIRSeye_p22-p27/p26/Note.txt",
+    "bytes": 68,
+    "sha256": "1115306fc35f7a4015749353137963bb69841be894fa1aaf210e79e1170dc748",
+    "publisher_checksum": "1115306fc35f7a4015749353137963bb69841be894fa1aaf210e79e1170dc748",
+    "checksum_algorithm": "sha256"
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p22-p27/p26/p26.csv",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/EEGfNIRSeye_p22-p27/p26/p26.csv",
+    "bytes": 607137260,
+    "sha256": "19caf84f4da00f50ef8b3a9bcab520c6f03095b19a83da7f3df55dfe70f6ddf3",
+    "publisher_checksum": "19caf84f4da00f50ef8b3a9bcab520c6f03095b19a83da7f3df55dfe70f6ddf3",
+    "checksum_algorithm": "sha256"
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p22-p27/p27/Note.txt",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/EEGfNIRSeye_p22-p27/p27/Note.txt",
+    "bytes": 31,
+    "sha256": "14b952df946c3531454c79781a9490a6f9b05abf8193ae81c46cb3aaf4c132b7",
+    "publisher_checksum": "14b952df946c3531454c79781a9490a6f9b05abf8193ae81c46cb3aaf4c132b7",
+    "checksum_algorithm": "sha256"
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p22-p27/p27/p27.csv",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/EEGfNIRSeye_p22-p27/p27/p27.csv",
+    "bytes": 552688153,
+    "sha256": "949d7f4d2d3c81d6d0c44d667ecd62b69c39b051667300ec47acf82074c57cec",
+    "publisher_checksum": "949d7f4d2d3c81d6d0c44d667ecd62b69c39b051667300ec47acf82074c57cec",
+    "checksum_algorithm": "sha256"
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p28-p32/p28/Note.txt",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/EEGfNIRSeye_p28-p32/p28/Note.txt",
+    "bytes": 31,
+    "sha256": "14b952df946c3531454c79781a9490a6f9b05abf8193ae81c46cb3aaf4c132b7",
+    "publisher_checksum": "14b952df946c3531454c79781a9490a6f9b05abf8193ae81c46cb3aaf4c132b7",
+    "checksum_algorithm": "sha256"
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p28-p32/p28/p28.csv",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/EEGfNIRSeye_p28-p32/p28/p28.csv",
+    "bytes": 554500762,
+    "sha256": "b55167606882358991f2cb5e28d310400ef426caef2370ab348bd9118cc9a5d1",
+    "publisher_checksum": "b55167606882358991f2cb5e28d310400ef426caef2370ab348bd9118cc9a5d1",
+    "checksum_algorithm": "sha256"
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p28-p32/p29/Note.txt",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/EEGfNIRSeye_p28-p32/p29/Note.txt",
+    "bytes": 31,
+    "sha256": "14b952df946c3531454c79781a9490a6f9b05abf8193ae81c46cb3aaf4c132b7",
+    "publisher_checksum": "14b952df946c3531454c79781a9490a6f9b05abf8193ae81c46cb3aaf4c132b7",
+    "checksum_algorithm": "sha256"
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p28-p32/p29/p29.csv",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/EEGfNIRSeye_p28-p32/p29/p29.csv",
+    "bytes": 583102880,
+    "sha256": "e596025fe61906a9b31cc805d7a9b3ac81ffd976ab6cf13f7a1f6c5eb1e8d74d",
+    "publisher_checksum": "e596025fe61906a9b31cc805d7a9b3ac81ffd976ab6cf13f7a1f6c5eb1e8d74d",
+    "checksum_algorithm": "sha256"
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p28-p32/p30/Note.txt",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/EEGfNIRSeye_p28-p32/p30/Note.txt",
+    "bytes": 31,
+    "sha256": "d10254991137c53ec0b20332a212280b258109571e462a2523f0d15c2381ef9c",
+    "publisher_checksum": "d10254991137c53ec0b20332a212280b258109571e462a2523f0d15c2381ef9c",
+    "checksum_algorithm": "sha256"
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p28-p32/p30/p30.csv",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/EEGfNIRSeye_p28-p32/p30/p30.csv",
+    "bytes": 557228087,
+    "sha256": "aa9c5e8b414b208645b582313decae558e11b058b875bac9e8abcc1126a49689",
+    "publisher_checksum": "aa9c5e8b414b208645b582313decae558e11b058b875bac9e8abcc1126a49689",
+    "checksum_algorithm": "sha256"
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p28-p32/p31/Note.txt",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/EEGfNIRSeye_p28-p32/p31/Note.txt",
+    "bytes": 31,
+    "sha256": "14b952df946c3531454c79781a9490a6f9b05abf8193ae81c46cb3aaf4c132b7",
+    "publisher_checksum": "14b952df946c3531454c79781a9490a6f9b05abf8193ae81c46cb3aaf4c132b7",
+    "checksum_algorithm": "sha256"
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p28-p32/p31/p31.csv",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/EEGfNIRSeye_p28-p32/p31/p31.csv",
+    "bytes": 565156000,
+    "sha256": "88623e2822c110b4ccc44c4d1e07a359567d0dd998c859137050f1f6294e6785",
+    "publisher_checksum": "88623e2822c110b4ccc44c4d1e07a359567d0dd998c859137050f1f6294e6785",
+    "checksum_algorithm": "sha256"
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p28-p32/p32/Note.txt",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/EEGfNIRSeye_p28-p32/p32/Note.txt",
+    "bytes": 31,
+    "sha256": "14b952df946c3531454c79781a9490a6f9b05abf8193ae81c46cb3aaf4c132b7",
+    "publisher_checksum": "14b952df946c3531454c79781a9490a6f9b05abf8193ae81c46cb3aaf4c132b7",
+    "checksum_algorithm": "sha256"
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p28-p32/p32/p32.csv",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/EEGfNIRSeye_p28-p32/p32/p32.csv",
+    "bytes": 551536554,
+    "sha256": "e19f76bf63de7f98961e4bb043498e4d1802153d0bb8c13564d0ff88c77b7f18",
+    "publisher_checksum": "e19f76bf63de7f98961e4bb043498e4d1802153d0bb8c13564d0ff88c77b7f18",
+    "checksum_algorithm": "sha256"
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p33-p37/p33/Note.txt",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/EEGfNIRSeye_p33-p37/p33/Note.txt",
+    "bytes": 31,
+    "sha256": "14b952df946c3531454c79781a9490a6f9b05abf8193ae81c46cb3aaf4c132b7",
+    "publisher_checksum": "14b952df946c3531454c79781a9490a6f9b05abf8193ae81c46cb3aaf4c132b7",
+    "checksum_algorithm": "sha256"
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p33-p37/p33/p33.csv",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/EEGfNIRSeye_p33-p37/p33/p33.csv",
+    "bytes": 575392610,
+    "sha256": "f75d7135bdd82a61768e0ce7e266044ee73a51b7527138342a125c39a0473740",
+    "publisher_checksum": "f75d7135bdd82a61768e0ce7e266044ee73a51b7527138342a125c39a0473740",
+    "checksum_algorithm": "sha256"
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p33-p37/p34/Note.txt",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/EEGfNIRSeye_p33-p37/p34/Note.txt",
+    "bytes": 31,
+    "sha256": "14b952df946c3531454c79781a9490a6f9b05abf8193ae81c46cb3aaf4c132b7",
+    "publisher_checksum": "14b952df946c3531454c79781a9490a6f9b05abf8193ae81c46cb3aaf4c132b7",
+    "checksum_algorithm": "sha256"
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p33-p37/p34/p34.csv",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/EEGfNIRSeye_p33-p37/p34/p34.csv",
+    "bytes": 583495624,
+    "sha256": "8141978a9cca2f16c65c7cc83a753f92bc11abb28896a83d4d283ebe9d945aab",
+    "publisher_checksum": "8141978a9cca2f16c65c7cc83a753f92bc11abb28896a83d4d283ebe9d945aab",
+    "checksum_algorithm": "sha256"
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p33-p37/p35/Note.txt",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/EEGfNIRSeye_p33-p37/p35/Note.txt",
+    "bytes": 31,
+    "sha256": "14b952df946c3531454c79781a9490a6f9b05abf8193ae81c46cb3aaf4c132b7",
+    "publisher_checksum": "14b952df946c3531454c79781a9490a6f9b05abf8193ae81c46cb3aaf4c132b7",
+    "checksum_algorithm": "sha256"
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p33-p37/p35/p35.csv",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/EEGfNIRSeye_p33-p37/p35/p35.csv",
+    "bytes": 577105623,
+    "sha256": "f86701857a9c1b66371474107de6b384c1059980b909c0a2cf116fa6f4639bcf",
+    "publisher_checksum": "f86701857a9c1b66371474107de6b384c1059980b909c0a2cf116fa6f4639bcf",
+    "checksum_algorithm": "sha256"
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p33-p37/p36/Note.txt",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/EEGfNIRSeye_p33-p37/p36/Note.txt",
+    "bytes": 31,
+    "sha256": "14b952df946c3531454c79781a9490a6f9b05abf8193ae81c46cb3aaf4c132b7",
+    "publisher_checksum": "14b952df946c3531454c79781a9490a6f9b05abf8193ae81c46cb3aaf4c132b7",
+    "checksum_algorithm": "sha256"
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p33-p37/p36/p36.csv",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/EEGfNIRSeye_p33-p37/p36/p36.csv",
+    "bytes": 589604207,
+    "sha256": "8fb4b2d6c2e8e65a4833fefad0f52cfa94af8282697689e4be18f556cf9e43dc",
+    "publisher_checksum": "8fb4b2d6c2e8e65a4833fefad0f52cfa94af8282697689e4be18f556cf9e43dc",
+    "checksum_algorithm": "sha256"
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p33-p37/p37/Note.txt",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/EEGfNIRSeye_p33-p37/p37/Note.txt",
+    "bytes": 31,
+    "sha256": "14b952df946c3531454c79781a9490a6f9b05abf8193ae81c46cb3aaf4c132b7",
+    "publisher_checksum": "14b952df946c3531454c79781a9490a6f9b05abf8193ae81c46cb3aaf4c132b7",
+    "checksum_algorithm": "sha256"
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p33-p37/p37/p37.csv",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/EEGfNIRSeye_p33-p37/p37/p37.csv",
+    "bytes": 583378732,
+    "sha256": "8ad1b16e5da9123b86cc8a18dd229a7245984b5e50055e1c98bda79e79e98824",
+    "publisher_checksum": "8ad1b16e5da9123b86cc8a18dd229a7245984b5e50055e1c98bda79e79e98824",
+    "checksum_algorithm": "sha256"
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p6-p10/p06/p06.csv",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/EEGfNIRSeye_p6-p10/p06/p06.csv",
+    "bytes": 587485080,
+    "sha256": "3da3ede9f63332f56c3b6fe9770b6b49b684422ebe6463743ec2f8746f8b8f8a",
+    "publisher_checksum": "3da3ede9f63332f56c3b6fe9770b6b49b684422ebe6463743ec2f8746f8b8f8a",
+    "checksum_algorithm": "sha256"
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p6-p10/p07/p07.csv",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/EEGfNIRSeye_p6-p10/p07/p07.csv",
+    "bytes": 631444868,
+    "sha256": "dec39b16324a3b94d3ac3d3c0948a97331b37f08d06f7f391ead72f3532aab94",
+    "publisher_checksum": "dec39b16324a3b94d3ac3d3c0948a97331b37f08d06f7f391ead72f3532aab94",
+    "checksum_algorithm": "sha256"
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p6-p10/p08/p08.csv",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/EEGfNIRSeye_p6-p10/p08/p08.csv",
+    "bytes": 578496151,
+    "sha256": "5db5fd9722c9f013e3b93f001774b1b8f2fb7fb85ff9bf16374829163532d906",
+    "publisher_checksum": "5db5fd9722c9f013e3b93f001774b1b8f2fb7fb85ff9bf16374829163532d906",
+    "checksum_algorithm": "sha256"
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p6-p10/p09/p09.csv",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/EEGfNIRSeye_p6-p10/p09/p09.csv",
+    "bytes": 622679764,
+    "sha256": "41cf0bd757b5974fa95f2a9505a4d6ad41eda0b5a349c901b9d98d4fd6483a7f",
+    "publisher_checksum": "41cf0bd757b5974fa95f2a9505a4d6ad41eda0b5a349c901b9d98d4fd6483a7f",
+    "checksum_algorithm": "sha256"
+  },
+  {
+    "path": "data/hci/raw/EEGfNIRSeye_p6-p10/p10/p10.csv",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/EEGfNIRSeye_p6-p10/p10/p10.csv",
+    "bytes": 614796522,
+    "sha256": "6b3043ab4de4817064e59758bedae2c1158d997114bb68ef4e11b3661e59761e",
+    "publisher_checksum": "6b3043ab4de4817064e59758bedae2c1158d997114bb68ef4e11b3661e59761e",
+    "checksum_algorithm": "sha256"
+  },
+  {
+    "path": "data/hci/raw/LICENSE.txt",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/LICENSE.txt",
+    "bytes": 25815,
+    "sha256": "bcdfcd4f31c790e30fb645dc36414907172405897adff329ad379eed85d12017",
+    "publisher_checksum": "bcdfcd4f31c790e30fb645dc36414907172405897adff329ad379eed85d12017",
+    "checksum_algorithm": "sha256"
+  },
+  {
+    "path": "data/hci/raw/README.txt",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/README.txt",
+    "bytes": 4911,
+    "sha256": "1edf32eda537806695f8e3789c80b2149e16c7533a0ccf404d223368a4c0e1a5",
+    "publisher_checksum": "1edf32eda537806695f8e3789c80b2149e16c7533a0ccf404d223368a4c0e1a5",
+    "checksum_algorithm": "sha256"
+  },
+  {
+    "path": "data/hci/raw/demographicCDrisk.csv",
+    "url": "https://physionet.org/files/neuro-stress-resilience-hci/1.0.0/demographicCDrisk.csv",
+    "bytes": 1196,
+    "sha256": "4b76b93a68e3c4ebbbab20675dc8fba67446f956394d8f16e3e3f2a77e76d276",
+    "publisher_checksum": "4b76b93a68e3c4ebbbab20675dc8fba67446f956394d8f16e3e3f2a77e76d276",
+    "checksum_algorithm": "sha256"
+  }
+]

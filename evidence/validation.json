@@ -1,0 +1,20 @@
+{
+  "unit_tests": {
+    "passed": 28,
+    "observed_command": "PYTHONPATH=src /workspace/scratch/70df879df337/eeg_runtime/bin/python -m pytest -q",
+    "warnings": "Two Opacus intermediate RDP-order warnings; all tests passed."
+  },
+  "real_sam40_pilot_runs": 13,
+  "athena_jobs_submitted": 0,
+  "slurm_validation": "mocked dependency and receipt test; no real scheduler in this workspace",
+  "shell_syntax": "all four scripts passed bash -n",
+  "python_compilation": "passed",
+  "hci_native_validation": "publisher-checksummed p01; streaming parse and phase audit passed",
+  "source_downloads": {
+    "sam40": "complete official archive; publisher MD5 verified",
+    "hci": "p01 complete SHA256 verified; full cohort deferred to Athena",
+    "stroop": "official version-pinned metadata inspected; auxiliary archive not locally analyzed",
+    "rwanda": "official API unavailable; not admitted to training"
+  },
+  "package_installation": "editable install and executable CLI doctor/matrix commands passed"
+}
