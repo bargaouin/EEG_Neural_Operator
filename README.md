@@ -7,14 +7,14 @@ Virginia Commonwealth University
 >
 > **[Course report (PDF)](reports/EEG_Course_Report.pdf)**  
 > **[Supplementary material (PDF)](reports/EEG_Supplement.pdf)**  
-> [IEEE manuscript (PDF)](reports/EEG_IEEE_Manuscript.pdf) · [Overleaf / LaTeX source](manuscript/)
+> [IEEE manuscript (PDF)](reports/EEG_IEEE_Manuscript.pdf) 
 
 This repository records the EEG reconstruction course project, its source code,
 prepared data, training records, model checkpoints, evaluations, and figures.
 The public report omits student V numbers. The original course submission with
 those identifiers is a separate document.
 
-## What the study asks
+## Problem Statement
 
 Can a compact residual Fourier neural operator (FNO) reconstruct deliberately
 corrupted EEG beyond one dataset? Does an advantage remain when the CNN
